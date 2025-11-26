@@ -1,0 +1,97 @@
+/* styles.css */
+body {
+    background: linear-gradient(160deg, #fff1f7 0%, #fff7fb 50%, #f7f3ff 100%);
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    color: #3d2a3a;
+    margin: 0;
+    padding: 0;
+  }
+
+  h1, h2, h3 {
+    color: #c32f64;
+    font-family: Georgia, serif;
+    margin-bottom: 0.25rem;
+  }
+
+  /* Fade-in for blocks */
+  .fade-in {
+    animation: fadeIn 0.6s ease-in-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Card look */
+  .metric-card {
+    padding: 16px;
+    border-radius: 14px;
+    background: rgba(255,255,255,0.94);
+    box-shadow: 0 8px 24px rgba(77, 44, 68, 0.06);
+    margin-bottom: 12px;
+  }
+
+  /* Buttons */
+  .stButton>button {
+    background: linear-gradient(90deg,#ff5d8f,#d33c6a) !important;
+    color: #fff !important;
+    border: none !important;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+
+  .stButton>button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(211, 60, 106, 0.18);
+  }
+
+  /* small UX */
+  .guess-box { font-size: 16px; padding: 8px; border-radius: 8px; }
+
+ /* Wrapper for minigames */
+ .st-key-guess_chunk_game, .st-key-guess_metrics_game, .st-key-guess_top_words, .st-key-photo_carousel, .st-key-metrics, .st-key-guess_top_emojis {
+    background: rgba(255, 255, 255, 0.65); /* Soft white, 65% opacity */
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    margin-top: 20px;
+}
+
+/* Title for each metric category */
+.metric-title {
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #ffecf5;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+/* List styling */
+.metric-list {
+    list-style: none;
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+
+.metric-list li {
+    margin: 5px 0;
+    padding: 8px 12px;
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Single values */
+.metric-value {
+    font-size: 1.2rem;
+    background: rgba(255, 255, 255, 0.18);
+    padding: 10px 15px;
+    border-radius: 12px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
